@@ -1,0 +1,7 @@
+{
+  "name": "Memory Tree 3D",
+  "description": "A 3D interactive Christmas tree visualization using personal photos as ornaments, featuring a warm festive atmosphere and golden particle effects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
